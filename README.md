@@ -1,4 +1,4 @@
-# Color Inspector y Cromalín
+# Color Inspector, Cromalín y Armado
 
 Paneles para Adobe Illustrator 2026 y 2027 en macOS.
 
@@ -21,4 +21,5 @@ Para actualizar, repite los mismos pasos.
 
 - macOS 13 o posterior.
 - Illustrator 2026 o 2027, abierto al menos una vez.
+- Para el texto del armado: Univers Condensed.
 - Para el rótulo del cromalín: Gotham Book, Gotham Condensed (Medium y Bold) y Helvetica Neue LT Std (Roman y Light Italic).
